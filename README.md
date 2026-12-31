@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Mohammad%20Rasol%20Zamani&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Junior%20Back-End%20Developer%20%7C%20Python%2C%20Django%20%26%20DRF&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=150&section=header&text=Mohammad%20Rasol%20Zamani&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Junior%20Back-End%20Developer&descAlignY=62" width="100%" alt="Header" />
   <br />
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+APIs+with+Python+%26+Django;PostgreSQL+%7C+Redis+%7C+Docker+%7C+CI%2FCD;Open+to+Junior+Back-End+%26+Full-Stack+roles" alt="Typing SVG" />
 </div>
@@ -41,5 +41,5 @@ I'm a junior back-end developer focused on building clean, reliable web APIs and
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=90&section=footer" width="100%" alt="Footer" />
 </div>
